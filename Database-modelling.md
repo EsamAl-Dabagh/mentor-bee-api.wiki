@@ -33,7 +33,7 @@ CRC card:
 Database tables: Mentors  
 _Contains the skills mentors are able to share with mentees_
 
-| id | user_id | bio               | skills                      |
+| id | user_id | bio               | skill                       |
 |----|---------|-------------------|-----------------------------|
 | 01 | 01      | Marine biologist  | Cetology (dolphinology)     |
 | 02 | 05      | Parachuting       | Aerodynamics and ergonomics |
